@@ -1,0 +1,47 @@
+body {
+  font-family: 'Orbitron', 'Noto Sans SC', Arial, sans-serif;
+  background: #0a0a0a;
+  color: #fff;
+  overflow-x: hidden;
+}
+.font-oriental {
+  font-family: 'Noto Sans SC', 'Orbitron', Arial, sans-serif;
+}
+/* Neon Button */
+.btn-neon {
+  background: linear-gradient(90deg, #ff0033 0%, #ffd700 100%);
+  color: #fff;
+  box-shadow: 0 0 10px #ff0033, 0 0 20px #ffd700;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.btn-neon:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #ffd700, 0 0 40px #ff0033;
+  background: linear-gradient(90deg, #ffd700 0%, #ff0033 100%);
+}
+/* Animación de tarjetas */
+.card-anim {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card-anim:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 32px 0 #ff003355;
+}
+/* Fondo partículas */
+#particles-bg {
+  position: fixed;
+  top: 0; left: 0; width: 100vw; height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+}
+/* Animación temporizador */
+.timer {
+  font-variant-numeric: tabular-nums;
+  font-size: 1.5rem;
+  color: #ffd700;
+  text-shadow: 0 0 8px #ff0033;
+  letter-spacing: 2px;
+}
